@@ -14,3 +14,4 @@ else:
     grade = 'Fail'
 
 print(f"Grade: {grade}")
+average = sum(marks/5)
